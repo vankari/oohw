@@ -1,0 +1,132 @@
+{
+  "format": "oohw-boardgame",
+  "version": 1,
+  "kind": "gomoku",
+  "size": 8,
+  "events": [
+    {
+      "kind": "move",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "kind": "move",
+      "row": 2,
+      "col": 0
+    },
+    {
+      "kind": "move",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "kind": "move",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "kind": "move",
+      "row": 0,
+      "col": 2
+    },
+    {
+      "kind": "move",
+      "row": 2,
+      "col": 2
+    },
+    {
+      "kind": "move",
+      "row": 0,
+      "col": 3
+    },
+    {
+      "kind": "move",
+      "row": 2,
+      "col": 3
+    }
+  ],
+  "state": {
+    "board": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "turn": 1,
+    "move_count": 8,
+    "passes": 0,
+    "captures": [
+      0,
+      0
+    ],
+    "undo_used": [
+      0,
+      0
+    ],
+    "last": [
+      2,
+      3
+    ],
+    "outcome": null
+  }
+}

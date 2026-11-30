@@ -1,0 +1,43 @@
+test_console_full_game_and_eof (test_games.ClientTests.test_console_full_game_and_eof) ... ok
+test_invalid_commands_are_feedback (test_games.ClientTests.test_invalid_commands_are_feedback) ... ok
+test_paths_preserve_windows_backslashes (test_games.ClientTests.test_paths_preserve_windows_backslashes) ... ok
+test_plan_has_required_composite_parts (test_games.ClientTests.test_plan_has_required_composite_parts) ... ok
+test_text_hints_toggle_and_help (test_games.ClientTests.test_text_hints_toggle_and_help) ... ok
+test_all_empty_region_has_no_owner (test_games.GoTests.test_all_empty_region_has_no_owner) ... ok
+test_area_territory_neutral_and_komi (test_games.GoTests.test_area_territory_neutral_and_komi) ... ok
+test_capture_is_legal_before_suicide_check (test_games.GoTests.test_capture_is_legal_before_suicide_check) ... ok
+test_capture_two_separate_groups (test_games.GoTests.test_capture_two_separate_groups) ... ok
+test_corner_capture_and_suicide (test_games.GoTests.test_corner_capture_and_suicide) ... ok
+test_group_distinct_liberties (test_games.GoTests.test_group_distinct_liberties) ... ok
+test_ko_from_reachable_game_and_undo_restores_history (test_games.GoTests.test_ko_from_reachable_game_and_undo_restores_history) ... ok
+test_move_resets_pass_count (test_games.GoTests.test_move_resets_pass_count) ... ok
+test_multi_stone_capture (test_games.GoTests.test_multi_stone_capture) ... ok
+test_no_legal_points_triggers_automatic_scoring (test_games.GoTests.test_no_legal_points_triggers_automatic_scoring) ... ok
+test_superko_checks_older_positions (test_games.GoTests.test_superko_checks_older_positions) ... ok
+test_two_passes_empty_board (test_games.GoTests.test_two_passes_empty_board) ... ok
+test_broken_line_does_not_win (test_games.GomokuTests.test_broken_line_does_not_win) ... ok
+test_draw_on_full_board (test_games.GomokuTests.test_draw_on_full_board) ... ok
+test_fifth_stone_on_full_board_wins_before_draw (test_games.GomokuTests.test_fifth_stone_on_full_board_wins_before_draw) ... ok
+test_four_win_directions (test_games.GomokuTests.test_four_win_directions) ... ok
+test_gomoku_rejects_pass (test_games.GomokuTests.test_gomoku_rejects_pass) ... ok
+test_occupied_and_out_of_range_do_not_mutate (test_games.GomokuTests.test_occupied_and_out_of_range_do_not_mutate) ... ok
+test_white_win_and_overline (test_games.GomokuTests.test_white_win_and_overline) ... ok
+test_resign_both_games_and_terminal_rejection (test_games.SessionTests.test_resign_both_games_and_terminal_rejection) ... ok
+test_sizes_and_factory_reuses_rules (test_games.SessionTests.test_sizes_and_factory_reuses_rules) ... ok
+test_start_restart_lifecycle (test_games.SessionTests.test_start_restart_lifecycle) ... ok
+test_undo_limit_cannot_be_undone (test_games.SessionTests.test_undo_limit_cannot_be_undone) ... ok
+test_undo_pass_and_capture (test_games.SessionTests.test_undo_pass_and_capture) ... ok
+test_corrupt_json_preserves_current_game (test_games.StorageTests.test_corrupt_json_preserves_current_game) ... ok
+test_duplicate_keys_rejected (test_games.StorageTests.test_duplicate_keys_rejected) ... ok
+test_ended_games_roundtrip (test_games.StorageTests.test_ended_games_roundtrip) ... ok
+test_illegal_replay_rejected (test_games.StorageTests.test_illegal_replay_rejected) ... ok
+test_oversized_file_and_nonfinite_numbers (test_games.StorageTests.test_oversized_file_and_nonfinite_numbers) ... ok
+test_roundtrip_preserves_state_history_ko_and_usage (test_games.StorageTests.test_roundtrip_preserves_state_history_ko_and_usage) ... ok
+test_save_failures_leave_game_and_existing_files_intact (test_games.StorageTests.test_save_failures_leave_game_and_existing_files_intact) ... ok
+test_tampered_board_and_wrong_boolean_rejected (test_games.StorageTests.test_tampered_board_and_wrong_boolean_rejected) ... ok
+test_unknown_schema_fields_version_size_and_action (test_games.StorageTests.test_unknown_schema_fields_version_size_and_action) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.138s
+
+OK
